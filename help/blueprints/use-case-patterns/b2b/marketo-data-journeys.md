@@ -46,20 +46,20 @@ ht-degree: 2%
 1. ジャーニーの決定とメールのパーソナライズのための購入、ライセンス、イベント登録など、ビジネスエンティティを表すために、必要に応じて関連スキーマを作成します。
 1. [XDM設定](https://experienceleague.adobe.com/ja/docs/journey-optimizer-b2b/user/admin/xdm-field-management/xdm-field-management){target="_blank"}を完了します。
    * Journey Optimizer B2B Editionでデフォルトで選択されている標準XDM フィールドのセット（_管理フィールド_&#x200B;とも呼ばれます）を確認します。 **[!UICONTROL 管理]**/**[!UICONTROL 設定]**&#x200B;のXDM設定に移動して、管理フィールドのセットを確認します。
-     * 「**[!UICONTROL 標準]**」タブを選択し、XDM個人プロファイルとXDM ビジネスアカウントの両方の&#x200B;**[!UICONTROL 管理フィールドを編集]**&#x200B;をクリックします。
-     * 「**[!UICONTROL 選択したフィールドのみを表示]**」オプションを選択すると、選択したフィールドの現在のリストが表示されます。
+     * 「**[!UICONTROL 標準]**」タブをSelectし、XDM個人プロファイルとXDM ビジネスアカウントの両方の&#x200B;**[!UICONTROL 管理フィールドを編集]**&#x200B;をクリックします。
+     * 「**[!UICONTROL 選択したフィールドのみを表示]**」オプションをSelectすると、選択したフィールドの現在のリストが表示されます。
      * 必要に応じてフィールドを追加または削除します。
        * `workEmail.address`は人物データセットに必要です。
        * `accountName`はアカウント データセットに必要です。
    * ジャーニーの&#x200B;_個人プロファイルの更新_&#x200B;および&#x200B;_アカウントプロファイルの更新_ アクションに使用するXDM フィールドのセットを設定します。 これらのフィールドは&#x200B;_更新可能フィールド_&#x200B;とも呼ばれます。
      * 「_[!UICONTROL 標準]_」タブで、「**[!UICONTROL 更新可能なフィールドを編集]**」をクリックして、XDM個人プロファイルとXDM ビジネスアカウントの両方を編集します。
-     * 更新するスキーマ、データセット、フィールドを選択します。
+     * 更新するスキーマ、データセット、フィールドをSelectします。
    * ジャーニーで使用するリレーショナルスキーマとフィールドを設定します。
-     * 「**[!UICONTROL リレーショナル]**」タブを選択し、「**[!UICONTROL リレーショナル XDM スキーマを選択]**」をクリックします。
-     * 使用するスキーマ、名前空間およびフィールドを選択します。
+     * 「**[!UICONTROL リレーショナル]**」タブをSelectし、「**[!UICONTROL Select リレーショナル XDM スキーマ]**」をクリックします。
+     * 使用するスキーマ、名前空間、フィールドをSelectします。
    * ジャーニーで使用するエクスペリエンスイベントを設定します。
-     * 「**[!UICONTROL イベント]**」タブを選択し、**[!UICONTROL エクスペリエンスイベントを選択]**&#x200B;をクリックします。
-     * 使用するエクスペリエンスイベントとフィールドを選択します。
+     * 「**[!UICONTROL イベント]**」タブをSelectし、**[!UICONTROL Select エクスペリエンスイベント]**&#x200B;をクリックします。
+     * Select エクスペリエンスイベントと、使用するフィールド。
 1. [Marketo Engage ソースコネクタ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)を設定します。
    * データディクショナリを使用して、ソースコネクタの[&#x200B; インポートマッピング &#x200B;](https://experienceleague.adobe.com/jp/docs/experience-platform/data-prep/ui/mapping#import-mapping)を定義します。
    * [実装に関する考慮事項](#implementation-considerations)を考慮する前に、プロファイルを有効にしないことをお勧めします。
