@@ -31,7 +31,7 @@ ht-degree: 0%
 ![Appleを使用して、アクティブな行に設定されたオーディエンスラベルを作成](assets/build-an-audience-set-label.png)
 
 
-## ターゲティングディメンションを選択
+## Select ターゲティングディメンション
 
 次の手順は、**ターゲティングディメンション** （つまり、クエリするテーブル）を選択することです。 次の手順を実行します。
 
@@ -41,7 +41,7 @@ ht-degree: 0%
 
 2. ポップアップで、**dep-rel: Customer Line**&#x200B;という名前のテーブルを検索して選択し、**確認** ボタンをクリックします。
 
-![dep-rel：顧客行テーブルを選択し、「確認」をクリックします](assets/build-an-audience-select-customer-line-table.png)
+![Select the dep-rel: Customer Line テーブルを開き、「確認」をクリックします](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
@@ -93,7 +93,7 @@ ht-degree: 0%
 
 1. **条件を追加** ボタンをクリックし、**>** アイコンをクリックして&#x200B;**dep-rel:** **製品\[Lookup]** スキーマを選択します
 
-   ![詳細：製品[検索] スキーマを選択するには、> アイコン &#x200B;](assets/build-an-audience-select-product-lookup-schema.png)をクリックします
+   ![Select the dep-rel：製品[検索] スキーマをクリックして> アイコン &#x200B;](assets/build-an-audience-select-product-lookup-schema.png)
 
 
 2. **Make**&#x200B;という名前のフィールドを探し、3つのドットをクリックして、**値の分布**&#x200B;を選択します
@@ -102,9 +102,9 @@ ht-degree: 0%
 
 
 
-3. 様々な値に注意してください。 `Apple`だけが必要です。幸いなことに、スペルが100も異なりません。 **Apple フィールド**&#x200B;をクリックして選択し、右上の&#x200B;**属性と値を選択ボタン**&#x200B;をクリックします。
+3. 様々な値に注意してください。 `Apple`だけが必要です。幸いなことに、スペルが100も異なりません。 **Apple フィールド**&#x200B;をクリックして選択し、右上の&#x200B;**Select属性と値ボタン**&#x200B;をクリックします。
 
-   ![属性と値を選択ボタンで選択されたApple値](assets/build-an-audience-select-apple-attribute-value.png)
+   ![Select属性と値ボタンで選択されたApple値](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
