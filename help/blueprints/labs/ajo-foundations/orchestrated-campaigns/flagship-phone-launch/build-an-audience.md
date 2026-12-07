@@ -22,7 +22,7 @@ ht-degree: 0%
 
 1. キャンバスで&#x200B;**+記号**&#x200B;をクリックし、**オーディエンスを作成** アクティビティを選択してワークフローに追加します
 
-   ![&#x200B; ワークフローキャンバスにオーディエンスアクティビティを作成](assets/build-an-audience-add-activity.png)を追加
+   ![ ワークフローキャンバスにオーディエンスアクティビティを作成](assets/build-an-audience-add-activity.png)を追加
 
 
 
@@ -31,17 +31,17 @@ ht-degree: 0%
 ![Appleを使用して、アクティブな行に設定されたオーディエンスラベルを作成](assets/build-an-audience-set-label.png)
 
 
-## ターゲティングディメンションを選択
+## Select ターゲティングディメンション
 
 次の手順は、**ターゲティングディメンション** （つまり、クエリするテーブル）を選択することです。 次の手順を実行します。
 
 1. ターゲティングディメンションボックスの&#x200B;**検索アイコン**&#x200B;をクリックします
 
-   ![&#x200B; ターゲティングディメンションボックス内の検索アイコン &#x200B;](assets/build-an-audience-search-targeting-dimension.png)
+   ![ ターゲティングディメンションボックス内の検索アイコン ](assets/build-an-audience-search-targeting-dimension.png)
 
 2. ポップアップで、**dep-rel: Customer Line**&#x200B;という名前のテーブルを検索して選択し、**確認** ボタンをクリックします。
 
-![dep-rel：顧客行テーブルを選択し、「確認」をクリックします](assets/build-an-audience-select-customer-line-table.png)
+![Select the dep-rel: Customer Line テーブルを開き、「確認」をクリックします](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
@@ -59,11 +59,11 @@ ht-degree: 0%
 
 1. 右側のパネルで「**オーディエンスを作成**」ボタンをクリックします
 
-   ![右側のパネルに「オーディエンスを作成」ボタン &#x200B;](assets/build-an-audience-click-create-audience.png)
+   ![右側のパネルに「オーディエンスを作成」ボタン ](assets/build-an-audience-click-create-audience.png)
 
 2. 次に、**条件を追加** ボタンをクリックします
 
-![&#x200B; オーディエンス定義の「条件を追加」ボタン &#x200B;](assets/build-an-audience-click-add-condition.png)
+![ オーディエンス定義の「条件を追加」ボタン ](assets/build-an-audience-click-add-condition.png)
 
 
 
@@ -81,7 +81,7 @@ ht-degree: 0%
 
 2. 条件の適格カウントを表示するには、**更新** アイコンをクリックします。
 
-条件1![&#128279;](assets/build-an-audience-condition-1-refresh-count.png)に対する241の適格カウントを示す更新アイコン
+条件1](assets/build-an-audience-condition-1-refresh-count.png)に対する241の適格カウントを示す![更新アイコン
 
 >[!TIP]
 >
@@ -93,18 +93,18 @@ ht-degree: 0%
 
 1. **条件を追加** ボタンをクリックし、**>** アイコンをクリックして&#x200B;**dep-rel:** **製品\[Lookup]** スキーマを選択します
 
-   ![詳細：製品[検索] スキーマを選択するには、> アイコン &#x200B;](assets/build-an-audience-select-product-lookup-schema.png)をクリックします
+   ![Select the dep-rel：製品[検索] スキーマをクリックして> アイコン ](assets/build-an-audience-select-product-lookup-schema.png)
 
 
 2. **Make**&#x200B;という名前のフィールドを探し、3つのドットをクリックして、**値の分布**&#x200B;を選択します
 
-   ![Make フィールドの値の分布オプション &#x200B;](assets/build-an-audience-make-distribution-of-values.png)
+   ![Make フィールドの値の分布オプション ](assets/build-an-audience-make-distribution-of-values.png)
 
 
 
-3. 様々な値に注意してください。 `Apple`だけが必要です。幸いなことに、スペルが100も異なりません。 **Apple フィールド**&#x200B;をクリックして選択し、右上の&#x200B;**属性と値を選択ボタン**&#x200B;をクリックします。
+3. 様々な値に注意してください。 `Apple`だけが必要です。幸いなことに、スペルが100も異なりません。 **Apple フィールド**&#x200B;をクリックして選択し、右上の&#x200B;**Select属性と値ボタン**&#x200B;をクリックします。
 
-   ![属性と値を選択ボタンで選択されたApple値](assets/build-an-audience-select-apple-attribute-value.png)
+   ![Select属性と値ボタンで選択されたApple値](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
@@ -151,7 +151,7 @@ ht-degree: 0%
 
 **この場合、最終的なオーディエンスサイズは何ですか？**
 
-![&#x200B; レコード数が0の最後の条件「最後の条件は0」 &#x200B;](assets/build-an-audience-challenge-zero-count-condition.png "最後の条件は0")
+![ レコード数が0の最後の条件「最後の条件は0」 ](assets/build-an-audience-challenge-zero-count-condition.png "最後の条件は0")
 
 ## 回答
 
